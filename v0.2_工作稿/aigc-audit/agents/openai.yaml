@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文论文修订与 AIGC 复核"
+  short_description: "精简论文并核对事实和引用，可按需生成同段对照稿，区分修订质量与检测结果"
+  default_prompt: "用 $aigc-audit 修订这段文字，给一份可直接采用的稿件，保留事实、限定和引用。有报告时分开说明检测结果。"
